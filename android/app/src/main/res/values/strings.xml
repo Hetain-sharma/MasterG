@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MasterG</string>
+    <string name="build_config_package">com.masterg.retail.ai</string>
+</resources>

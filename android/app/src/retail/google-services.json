@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "984006861833",
+    "project_id": "masterg-8eca8",
+    "storage_bucket": "masterg-8eca8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:984006861833:android:e7f34094862824d4a004d8",
+        "android_client_info": {
+          "package_name": "com.masterg.retail.ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCc0OHdyQYztLTYzSu8j6L87hX_r1E2Cv8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
